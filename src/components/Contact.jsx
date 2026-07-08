@@ -79,7 +79,7 @@ const Contact = () => {
           user_name: form.name,
           my_name: "Pankaj Paswan",
           user_email: form.email,
-          my_email: "pankajpaswan4396@gmail.com",
+          my_email: "8081pankajpaswan@gmail.com",
           user_message: form.message,
         },
         publicKey
