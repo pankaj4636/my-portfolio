@@ -12,7 +12,7 @@ import { fadeIn, textVariant } from "../utils/motion";
 import useMediaQuery from "../utils/useMediaQuery";
 import ProjectModal from "./ProjectModal";
 
-const ProjectCard = ({ index, name, image, source_code_link, onOpenModal }) => {
+const ProjectCard = ({ index, name, image, logo, source_code_link, onOpenModal }) => {
   const { hoverDepth, previewReady, handlers } = useCardIntent({
     id: `project-${index}`,
     hoverDelay: 200,
@@ -121,9 +121,18 @@ const ProjectCard = ({ index, name, image, source_code_link, onOpenModal }) => {
           </motion.div>
 
           {/* Project Title - Larger for prominence */}
-          <h3 className="text-white font-bold text-lg leading-snug mb-2 tracking-tight group-hover:text-blue-50 transition-colors duration-400 line-clamp-2">
-            {name}
-          </h3>
+          <div className="flex items-center gap-3 mb-2">
+            {logo && (
+              <img 
+                src={logo} 
+                alt={`${name} logo`} 
+                className="w-10 h-10 rounded-full object-cover border border-white/20 shadow-sm" 
+              />
+            )}
+            <h3 className="text-white font-bold text-lg leading-snug tracking-tight group-hover:text-blue-50 transition-colors duration-400 line-clamp-2">
+              {name}
+            </h3>
+          </div>
 
           {/* Premium Underline Accent */}
           <div className="h-[1.5px] w-0 group-hover:w-12 bg-gradient-to-r from-blue-500 to-blue-400 rounded-full transition-all duration-600 ease-out"></div>

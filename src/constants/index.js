@@ -33,6 +33,8 @@ import {
   about,
   novalearn1,
   novalearn2,
+  infralynx_logo,
+  clarity_connect_logo,
 } from "../assets";
 
 export const navLinks = [
@@ -127,6 +129,7 @@ const projects = [
       },
     ],
     image: neuralnet,
+    logo: infralynx_logo,
     images: [neuralnet], // Reuse existing image for now
     source_code_link: "https://github.com/IIIT-Sricity-FSD-2024-2028/4_InfraLynx",
     live_demo_link: "#",
@@ -165,6 +168,7 @@ const projects = [
       },
     ],
     image: krypton,
+    logo: clarity_connect_logo,
     images: [krypton], // Reuse existing image for now
     source_code_link: "https://github.com/pankaj4636/Clarity-Connect",
     live_demo_link: "#",

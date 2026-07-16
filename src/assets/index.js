@@ -18,6 +18,9 @@ import neuralnet2 from "./project/neuralnet2.png";
 import neuralnet3 from "./project/neuralnet3.png";
 import neuralnet4 from "./project/neuralnet4.png";
 
+import infralynx_logo from "./project/infralynx_logo.png";
+import clarity_connect_logo from "./project/clarity_connect_logo.png";
+
 import malariadetectionsystem from "./project/malariadetectionsystem.png";
 import malariadetectionsystem1 from "./project/malariadetectionsystem1.png";
 import malariadetectionsystem2 from "./project/malariadetectionsystem2.jpg";
@@ -89,4 +92,6 @@ export {
   neuralnet2,
   neuralnet3,
   neuralnet4,
+  infralynx_logo,
+  clarity_connect_logo,
 };
