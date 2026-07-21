@@ -101,11 +101,13 @@ const Contact = () => {
         },
         (error) => {
           setLoading(false);
-          console.error(error);
+          console.error("EmailJS Error:", error);
           play("error");
+          
+          const errorMsg = error?.text || error?.message || "Unknown error occurred";
           setToast({
             open: true,
-            message: "Ahh, something went wrong. Please try again.",
+            message: `Error: ${errorMsg}`,
             type: "error",
           });
         }
@@ -155,6 +157,7 @@ const Contact = () => {
                   value={form.name}
                   onChange={handleChange}
                   placeholder="Your Name"
+                  autoComplete="name"
                   className="bg-[#07080d] py-3 sm:py-4 px-4 sm:px-6 placeholder:text-[#fafafa8a] rounded-lg outline-none border-none font-medium text-sm sm:text-base w-full"
                 />
               </label>
@@ -168,6 +171,7 @@ const Contact = () => {
                   value={form.email}
                   onChange={handleChange}
                   placeholder="you@example.com"
+                  autoComplete="email"
                   className="bg-[#07080d] py-3 sm:py-4 px-4 sm:px-6 placeholder:text-[#fafafa8a] rounded-lg outline-none border-none font-medium text-sm sm:text-base w-full"
                 />
               </label>
